@@ -1,0 +1,33 @@
+footer {
+  background: #fff;
+  color: var(--ink);
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.footer-inner {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.saletyni-logo {
+  display: block;
+  width: 335px;
+  height: 115px;
+  background: url('saletyni.jpg') no-repeat -80px -100px / 620px auto;
+}
+
+.footer-invitation { display: flex; align-items: end; height: 180px; gap: 18px; }
+.invite-word { display: block; width: 215px; height: 90px; background: url('saletyni.jpg') no-repeat -116px -725px / 620px auto; }
+.cyclist { display: block; width: 225px; height: 180px; background: url('saletyni.jpg') no-repeat -422px -552px / 620px auto; }
+
+@media (max-width: 720px) {
+  .footer-inner { min-height: 0; display: grid; grid-template-columns: 1fr; justify-items: center; gap: 18px; }
+  .saletyni-logo { transform: scale(.88); transform-origin: center; }
+  .footer-invitation { height: 142px; }
+  .invite-word { transform: scale(.8); transform-origin: right bottom; margin-right: -25px; }
+  .cyclist { height: 142px; width: 175px; background-size: 500px auto; background-position: -340px -446px; }
+}
